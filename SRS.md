@@ -1,10 +1,10 @@
                                                 **  Software Requirements Specification (SRS) **
 
-                                         _______________**  Hospital Billing System**_______________
+                                         _______________  Hospital Billing System ________________
 
 # Chapter 1
 
-Introduction:
+Introduction
 
 There are many hospital billing management software available, a lot of hospitals still rely on paper-based
 records, especially those in the developing world. Science and technology have brought improvements to every
@@ -177,4 +177,5 @@ Quality:
      basic health management organizational services.
 
    • Maintainability: The administrators maintain the software for the better services.
+
    • Usability: It satisfies a maximum number of user needs.
