@@ -1,6 +1,6 @@
 Welcome to the Dragon_Super wiki!
 
-Dragon_Super
+# Dragon_Super
 
 Member's Description :
 
