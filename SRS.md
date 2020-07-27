@@ -57,7 +57,7 @@ organizations. It will provide so many advantages.
 
   6. Financial aid of an patient and help the user to create payment by installation via credit card.
 
-  7.Providing basic healthcare tips.
+  7. Providing basic healthcare tips.
 
   8. It will provide a GPS service to find a hospital near the user.
 
