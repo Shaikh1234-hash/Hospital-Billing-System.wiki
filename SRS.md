@@ -1,10 +1,10 @@
-                                              **  Software Requirements Specification (SRS) **
+                                              ** Software Requirements Specification (SRS)**
 
-                                       _______________  Hospital Billing System ________________
+                                       _______________  **Hospital Billing System** ________________
 
 # Chapter 1
 
-Introduction
+**Introduction**
 
 There are many hospital billing management software available, a lot of hospitals still rely on paper-based
 records, especially those in the developing world. Science and technology have brought improvements to every
@@ -17,19 +17,19 @@ And, because it never really becomes a priority for them, these hospitals contin
 help explain what makes the billing system so important, we are going to mention some of the basic modules
 that can be found in all the top hospital management software and how they make things easier.
 
-1.1 Purpose
+**1.1 Purpose**
 
 Our aim is to create such a software that holds all the data of a healthcare organization’s billing record. we can
 say that will be a billing software which will keep and maintain all billing services such as pharmacy billing,
 admission billing, salary, etc.
 
-1.2 Intended Audience
+**1.2 Intended Audience**
 This Software Requirements document is intended for:
   • Developers
   • Project testers
   • End users
 
-1.3 Intended Use
+**1.3 Intended Use**
 
 Developers: Developers are who can review project’s capabilities and more easily understand where their
 efforts should be given to improve or add more features into it.
@@ -37,7 +37,7 @@ Project testers: They can use this document as a base for their testing strategy
 solve that using a requirements document.
 End users: End users of this application are the people who will use this software.
 
-1.4 Product Scope
+**1.4 Product Scope**
 
 We are creating this software to help the healthcare organizations. And Obviously we have some business goals
 too. We are creating this software in a special way. We will use some dynamic features that will attract users
@@ -61,7 +61,7 @@ organizations. It will provide so many advantages.
 
   8. It will provide a GPS service to find a hospital near the user.
 
-1.5 Risk Definition
+**1.5 Risk Definition**
 
 There will be some risks involved in our project. Those who are using same kind of software so, what will be
 the main reason that would motivate them to join or use our software.
@@ -71,9 +71,9 @@ also providing the people to find out there nearest hospital in times of emergen
 
 ## Chapter 2
 
-Overall Description
+**Overall Description**
 
-2.1 User Classes and Characteristics
+**2.1 User Classes and Characteristics**
 
 This software will be used in the hospital to maintain all the billing services like admission bill,patient information,room registration, patient registration etc that will help to maintain all the information in one app
 which is easier to use and the information will be recorded safely to conduct the management system easily.
@@ -103,7 +103,7 @@ to customers.The key features are given below:
 
   v.Manage inventory.
 
-2.2 User Needs
+**2.2 User Needs**
 
 As the project is Hospital Billing System,there will be different users who will use this system. when a patient
 admitted into a hospital,at first the receptionist need to register the patient information and then admitted
@@ -117,18 +117,18 @@ So, from these two examples, we can see that users need a system where their inf
 with details and thus it will be easy to maintain the hospital records and all the information. We can say that
 these are the user needs for this system.
 
-2.3 Operating Environment
+**2.3 Operating Environment**
 
     The software will be compatible with any windows operating system.
 
-2.4 Constraints
+**2.4 Constraints**
 
   • Resource limitations (Who and what is required to do the work?)
   • Time restrictions (By when should the output be delivered)
   • Budget restrictions (How much money is available to achieve the outcome)
   • Risk (What can go wrong)
 
-2.5 Assumptions
+**2.5 Assumptions**
 
   • Users have a knowledge of English
   • Users have idea of how to install a software
@@ -137,11 +137,11 @@ these are the user needs for this system.
 
 ### Chapter 3
 
-Requirements
+**Requirements**
 
-3.1 Functional Requirements
+**3.1 Functional Requirements**
 
-System features:
+**System features:**
 
   • Administrator: Administrator can hold the whole information working in this software.
 
@@ -160,18 +160,18 @@ System features:
 
   • Hospital search: Anybody can search hospitals near them.
 
-3.2 Non Functional Requirements
+**3.2 Non Functional Requirements**
 
-Performance: The product is a software so it will take initial load time depending on the RAM and processor
+**Performance:** The product is a software so it will take initial load time depending on the RAM and processor
 of the PC. So mainly the performance will depend upon hardware components of the client/user. But we will
 try to provide better interactivity to the user which will need less time to load data and interact with the
 system. So, ultimately user experience will be smoother.
 
-Safety: There will be a backup log so that damage or crush data can be recovered by using backup log.
+**Safety:** There will be a backup log so that damage or crush data can be recovered by using backup log.
 
-Security: No one can access the details of any user without permission of the administrator.
+**Security:** No one can access the details of any user without permission of the administrator.
 
-Quality:
+**Quality:**
 
    • Availability: The System will be available to store all kinds of billing related works and some other
      basic health management organizational services.
