@@ -118,7 +118,7 @@ Confirmation/ Acceptance:
       •	The insurance officer will collect the tax amount of the user.
       •	The insurance officer calculate the yearly income.
       •	Insurance officer will offer the bank’s name to insurance user.
-      •   Insurance officer can give others financial information of hospital to user.
+      •     Insurance officer can give others financial information of hospital to user.
 
  ===========================8==============================
 
