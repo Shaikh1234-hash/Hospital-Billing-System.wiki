@@ -1,6 +1,6 @@
-                                              # Software Requirements Specification (SRS)
-
-                                       _______________  **Hospital Billing System** ________________
+                                                  **Software Requirements Specification (SRS)**
+ 
+                                     **_______________  **Hospital Billing System** ________________**
 
 # Chapter 1
 
