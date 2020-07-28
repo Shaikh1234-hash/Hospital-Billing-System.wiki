@@ -3,18 +3,24 @@
 
 # User Stories                                                           
 Project Type:  Hospital Billing System
+
 ============================1==============================
+
 As an administrator
+
 I want to maintain the software 
+
 So that, I can keep everything updated with the time being
+
 Confirmation/ Acceptance:
-•	Administrator can maintain the registrations and look up the staff’s information
-•	Administrator can edit any information with the declaration
-•	Administrator can look up the financial report
-•	Administrator can check any profile or any specific expense report
-•	Administrator can hold any harmful registration 
-•	Administrator can provide technical support for software and hardware issues that users face
-•	Administrator can update the software anytime
+
+      •	Administrator can maintain the registrations and look up the staff’s information
+      •	Administrator can edit any information with the declaration
+      •	Administrator can look up the financial report
+      •	Administrator can check any profile or any specific expense report
+      •	Administrator can hold any harmful registration 
+      •	Administrator can provide technical support for software and hardware issues that users face
+      •	Administrator can update the software anytime
 
 ============================2==============================
 As a receptionist
