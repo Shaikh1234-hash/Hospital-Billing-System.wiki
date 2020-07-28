@@ -71,8 +71,8 @@ Confirmation/Acceptance:
       •	According to the needs, he can re-stock the essential drugs and can keep it for time to time update.
       •	Pharmacist can also check the expired drugs and can replace those drugs with the new drugs.
       •	To maintain the drug inventory, pharmacist will be able to negotiate price, will set up a partnership with other organizations to decrease costs 
-       and will utilize the drug program.
-     •	Pharmacist can add the purchasing of the digs according to the needs.
+               and will utilize the drug program.
+      •	Pharmacist can add the purchasing of the digs according to the needs.
 
 
 ============================5==============================
