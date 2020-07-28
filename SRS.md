@@ -81,27 +81,27 @@ Here admin will be primary user who has the full access to the system that means
 any activity with regard to the system and he will be the highest privileged user who can access to the system.
 The key features are given below:
 
-  i.Manage employees and patients.
+    i. Manage employees and patients.
 
-  ii.Administrator.
+    ii. Administrator.
 
-  iii.Manage salaries.
+    iii. Manage salaries.
 
-  iv.Insurance verification.
+    iv. Insurance verification.
 
 
 The secondary user will be the employee who will interact with the systems most often to supply service
 to customers.The key features are given below:
 
-  i.Keep track of patient details.
+    i. Keep track of patient details.
 
-  ii.Maintain bill details.
+    ii. Maintain bill details.
 
-  iii.Manage receptionist.
+    iii. Manage receptionist.
 
-  iv.Manage head nurse.
+    iv. Manage head nurse.
 
-  v.Manage inventory.
+    v. Manage inventory.
 
 **2.2 User Needs**
 
@@ -143,22 +143,22 @@ these are the user needs for this system.
 
 **System features:**
 
-  • Administrator: Administrator can hold the whole information working in this software.
+   • Administrator: Administrator can hold the whole information working in this software.
 
-  • Receptionist: Receptionist can maintain the patients registration, information and admission into a hospital.
+   • Receptionist: Receptionist can maintain the patients registration, information and admission into a hospital.
 
-  • Billing officer: Billing officer will maintain billing related procedures and can work with the financial report.
+   • Billing officer: Billing officer will maintain billing related procedures and can work with the financial report.
 
-  • Pharmacist: Pharmacist can manage the drug inventories.
+   • Pharmacist: Pharmacist can manage the drug inventories.
 
-  • Head Nurse: As a head nurse the user can update patient history, patient status, and patient checkout.
+   • Head Nurse: As a head nurse the user can update patient history, patient status, and patient checkout.
 
-  • Patient: As a patient the user can set an appointment or choose a doctor .
+   • Patient: As a patient the user can set an appointment or choose a doctor .
 
-  • Insurance Verification: Insurance verification is the process of contacting the insurance company to determine whether the patient’s healthcare 
-    benefits cover the required procedures. In this system will provide insurance facilities through bank.
+   • Insurance Verification: Insurance verification is the process of contacting the insurance company to determine whether the patient’s healthcare 
+     benefits cover the required procedures. In this system will provide insurance facilities through bank.
 
-  • Hospital search: Anybody can search hospitals near them.
+   • Hospital search: Anybody can search hospitals near them.
 
 **3.2 Non Functional Requirements**
 
