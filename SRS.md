@@ -143,22 +143,22 @@ these are the user needs for this system.
 
 **System features:**
 
-   • Administrator: Administrator can hold the whole information working in this software.
+     • Administrator: Administrator can hold the whole information working in this software.
 
-   • Receptionist: Receptionist can maintain the patients registration, information and admission into a hospital.
+     • Receptionist: Receptionist can maintain the patients registration, information and admission into a hospital.
 
-   • Billing officer: Billing officer will maintain billing related procedures and can work with the financial report.
+     • Billing officer: Billing officer will maintain billing related procedures and can work with the financial report.
 
-   • Pharmacist: Pharmacist can manage the drug inventories.
+     • Pharmacist: Pharmacist can manage the drug inventories.
 
-   • Head Nurse: As a head nurse the user can update patient history, patient status, and patient checkout.
+     • Head Nurse: As a head nurse the user can update patient history, patient status, and patient checkout.
 
-   • Patient: As a patient the user can set an appointment or choose a doctor .
+     • Patient: As a patient the user can set an appointment or choose a doctor .
 
-   • Insurance Verification: Insurance verification is the process of contacting the insurance company to determine whether the patient’s healthcare 
+     • Insurance Verification: Insurance verification is the process of contacting the insurance company to determine whether the patient’s healthcare 
      benefits cover the required procedures. In this system will provide insurance facilities through bank.
 
-   • Hospital search: Anybody can search hospitals near them.
+     • Hospital search: Anybody can search hospitals near them.
 
 **3.2 Non Functional Requirements**
 
@@ -173,9 +173,9 @@ system. So, ultimately user experience will be smoother.
 
 **Quality:**
 
-   • Availability: The System will be available to store all kinds of billing related works and some other
+     • Availability: The System will be available to store all kinds of billing related works and some other
      basic health management organizational services.
 
-   • Maintainability: The administrators maintain the software for the better services.
+     • Maintainability: The administrators maintain the software for the better services.
 
-   • Usability: It satisfies a maximum number of user needs.
+     • Usability: It satisfies a maximum number of user needs.
