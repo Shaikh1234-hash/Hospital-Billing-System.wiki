@@ -81,7 +81,7 @@ So that, I can keep the hospital’s pharmacy department up to date and can give
 
 As a Head nurse I want to update patient history, patient status and patient check out.
 
-**Confirmation/Acceptance: **
+**Confirmation/Acceptance:**
 
       •	Head nurse can update the patient health history.
       •	Head nurse can edit the patient current situation.
