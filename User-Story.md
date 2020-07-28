@@ -113,12 +113,12 @@ As an insurance verify-er I want to check patient insurance for the treatment, s
 Confirmation/ Acceptance:
 
       •	Insurance officer will collect primary information from administration.
-      •	 Insurance officer will check the current balance of user.
-      •	 Insurance officer can get the balance amount from administration.
+      •	Insurance officer will check the current balance of user.
+      •	Insurance officer can get the balance amount from administration.
       •	The insurance officer will collect the tax amount of the user.
       •	The insurance officer calculate the yearly income.
-      •	 Insurance officer will offer the bank’s name to insurance user.
-      •	 Insurance officer can give others financial information of hospital to user.
+      •	Insurance officer will offer the bank’s name to insurance user.
+      • Insurance officer can give others financial information of hospital to user.
 
  ===========================8==============================
 
