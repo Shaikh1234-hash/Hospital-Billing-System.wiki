@@ -44,22 +44,22 @@ too. We are creating this software in a special way. We will use some dynamic fe
 to use our software or make the user to stay with us. Using this software will be beneficial for the healthcare
 organizations. It will provide so many advantages.
 
-  1. It makes easier to access the software. It will allow the management committee to hold all the information of the entire billing history person by 
+    1. It makes easier to access the software. It will allow the management committee to hold all the information of the entire billing history person by 
      person.
 
-  2. It will allow to hold the information created by the receptionist.
+    2. It will allow to hold the information created by the receptionist.
 
-  3. pharmacy bills, admission bills, and financial reports will be kept safely in one place.
+    3. pharmacy bills, admission bills, and financial reports will be kept safely in one place.
 
-  4. It will help to manage the inventory of any purchase or any medicine available in the store.
+    4. It will help to manage the inventory of any purchase or any medicine available in the store.
 
-  5. It will keep track on the patient history upon the billing status.
+    5. It will keep track on the patient history upon the billing status.
 
-  6. Financial aid of an patient and help the user to create payment by installation via credit card.
+    6. Financial aid of an patient and help the user to create payment by installation via credit card.
 
-  7. Providing basic healthcare tips.
+    7. Providing basic healthcare tips.
 
-  8. It will provide a GPS service to find a hospital near the user.
+    8. It will provide a GPS service to find a hospital near the user.
 
 **1.5 Risk Definition**
 
