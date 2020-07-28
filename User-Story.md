@@ -12,7 +12,7 @@ I want to maintain the software
 
 So that, I can keep everything updated with the time being
 
-Confirmation/ Acceptance:
+**Confirmation/ Acceptance:**
 
       •	Administrator can maintain the registrations and look up the staff’s information
       •	Administrator can edit any information with the declaration
@@ -24,13 +24,13 @@ Confirmation/ Acceptance:
 
 ============================2==============================
 
-As a receptionist
+**As a receptionist**
 
 I want to add the information of patients
 
 So that, I can manage the information of any patient
 
-Confirmation/ Acceptance:
+**Confirmation/ Acceptance:**
 
       •	Receptionist can register patients
       •	If any field is empty the system will give a warning
@@ -42,13 +42,13 @@ Confirmation/ Acceptance:
 
 ============================3==============================
 
-As a Billing officer
+**As a Billing officer**
 
 I want to add the billing information of the system.
 
 So that, I can maintain the billing process and update them according to the changing number of patients and the changing bill of pharmacy.
 
-Confirmation/Acceptance:
+**Confirmation/Acceptance:**
 
       •	Billing officer will keep the customer files updated with bills and contact information.
       •	Billing officer can add the pharmacy bill of the hospital.
@@ -59,13 +59,13 @@ Confirmation/Acceptance:
 
 ============================4==============================
 
-As a Pharmacist:
+**As a Pharmacist:**
  
 I want to manage the drug inventories of the hospital.
 
 So that, I can keep the hospital’s pharmacy department up to date and can give value of the medication purchases.
 
-Confirmation/Acceptance: 
+**Confirmation/Acceptance:** 
 
       •     Pharmacist can check all the available drugs in the hospital.
       •	According to the needs, he can re-stock the essential drugs and can keep it for time to time update.
@@ -77,11 +77,11 @@ Confirmation/Acceptance:
 
 ============================5==============================
 
-As a Head nurse:
+**As a Head nurse:**
 
 As a Head nurse I want to update patient history, patient status and patient check out.
 
-Confirmation/Acceptance: 
+**Confirmation/Acceptance: **
 
       •	Head nurse can update the patient health history.
       •	Head nurse can edit the patient current situation.
@@ -92,11 +92,11 @@ Confirmation/Acceptance:
 ============================6==============================
 
 
-As a Patient:
+**As a Patient:**
 
 As a patient I want to manage the appointment, choose the doctor and appointment reminder.
 
-Confirmation/Acceptance:
+**Confirmation/Acceptance:**
 
       •	Patient can manage an appointment.
       •	Patient can choose doctor from the doctor list.
@@ -106,11 +106,11 @@ Confirmation/Acceptance:
 
 ============================7==============================
 
-Insurance Officer:
+**Insurance Officer:**
 
 As an insurance verify-er I want to check patient insurance for the treatment, so that patient admission will be easier. 
 
-Confirmation/ Acceptance:
+**Confirmation/ Acceptance:**
 
       •	Insurance officer will collect primary information from administration.
       •	Insurance officer will check the current balance of user.
@@ -123,19 +123,19 @@ Confirmation/ Acceptance:
  ===========================8==============================
 
 
-Membership officer:
+**Membership officer:**
 
 As a membership officer I have some responsibility to provide good facilities to our hospital members.so I want to do some following tasks.
 
-Confirmation/Acceptance:
+**Confirmation/Acceptance:**
 
       •	The officer will collect the patient primary information from administration.
       •	The officer will collect the visited doctor name or doctor’s id to be a member of this hospital.
       •	The officer will provide two type of membership, one is premium membership and other is regular membership.
 
-Premium Membership: User provide membership fee for life time membership, user will get up to 15% discount. (If user has more than 6 lac per year income, system will give automatic membership offer to user for opening a premium membership account.)
+**Premium Membership:** User provide membership fee for life time membership, user will get up to 15% discount. (If user has more than 6 lac per year income, system will give automatic membership offer to user for opening a premium membership account.)
 
-Regular Membership: user membership fee is Free. And for the Time Constant, membership expiration date will be added with this feature. User will get up to 10% discount.
+**Regular Membership:** user membership fee is Free. And for the Time Constant, membership expiration date will be added with this feature. User will get up to 10% discount.
 
       •	The officer will provide the membership card or pin number to patient.
       •	The officer will provide a card with written facilities information for a member. 
