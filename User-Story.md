@@ -2,11 +2,11 @@
 
 
 # User Stories                                                           
-Project Type:  Hospital Billing System
+## Project Type:  Hospital Billing System
 
 ============================1==============================
 
-As an administrator
+**As an administrator**
 
 I want to maintain the software 
 
