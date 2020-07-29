@@ -1,1 +1,1 @@
-Welcome to the Dragon_Super wiki!
+# Welcome to the Dragon_Super wiki!
