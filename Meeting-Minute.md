@@ -17,8 +17,8 @@ End Time: 9.45 pm.
 * Action-2: Clear the concepts of coding standards (camelCasing).
 
 
-Action	Allocated team member(s)	deadline
-Action-1	SH, SAM	09/08/2020
-Action-2	KF,ABW	09/08/2020
+Action	|Allocated team member(s)|	deadline|
+Action-1|	SH, SAM	|09/08/2020|
+Action-2|	KF,ABW	|09/08/2020|
 
 
