@@ -18,6 +18,7 @@ End Time: 9.45 pm.
 
 
 |Action	 | Allocated team member(s)|	deadline|
+|--------|-------------------------|------------|
 |Action-1|	SH, SAM	           |  09/08/2020|
 |Action-2|	KF,ABW      	   |  09/08/2020|
 
