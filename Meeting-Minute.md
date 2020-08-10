@@ -6,7 +6,7 @@ End Time: 9.45 pm.
 
 ## Decisions
 =========
-* The next 1-1.2 weeks, team will work on coding standards (camelCasing).
+* The next 1-1.2 weeks, team will work on coding standards (camelCasing and sentence case).
 * Team will work on JAVA programming language.
 * We have distributed our work among team members.
 * We will also include individual use cases for every feature.
@@ -14,7 +14,7 @@ End Time: 9.45 pm.
 ### Actions
 =======
 * Action-1: Clear the concepts of JAVA programming language.
-* Action-2: Clear the concepts of coding standards (camelCasing).
+* Action-2: Clear the concepts of coding standards (camelCasing and sentence case).
 
 
 |Action	 | Allocated team member(s)|	deadline|
