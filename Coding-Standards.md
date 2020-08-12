@@ -1,4 +1,4 @@
-# The following coding standards we are going to follow throughout the whole project
+# camelCase & Sentence case
 
 **camelCase:** camelCase is a naming convention in which each word within a compound word is capitalized except for the first word. Software developers often use camelCase when writing source code. CamelCase is useful in programming since element names cannot contain spaces. The camelCase naming convention makes compound names more readable. 
 
