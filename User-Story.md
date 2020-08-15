@@ -8,7 +8,7 @@
 
 **As an admin**
 
-I want to look up the software.
+I want to look up the system.
 
 So that, I can keep everything updated with the time being.
 
