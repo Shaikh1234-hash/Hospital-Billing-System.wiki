@@ -106,7 +106,7 @@ As a patient I want to manage the appointment, choose the doctor and appointment
 
 ============================7==============================
 
-**Insurance Officer:**
+**As an Insurance Officer:**
 
 As an insurance verify-er I want to check patient insurance for the treatment, so that patient admission will be easier. 
 
@@ -123,7 +123,7 @@ As an insurance verify-er I want to check patient insurance for the treatment, s
  ===========================8==============================
 
 
-**Membership officer:**
+**As a Membership officer:**
 
 As a membership officer I have some responsibility to provide good facilities to our hospital members.so I want to do some following tasks.
 
