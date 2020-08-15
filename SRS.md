@@ -143,7 +143,7 @@ these are the user needs for this system.
 
 **System features:**
 
-     • Administrator: Administrator can hold the whole information working in this software.
+     • Admin: Admin can hold the whole information working in this software.
 
      • Receptionist: Receptionist can maintain the patients registration, information and admission into a hospital.
 
