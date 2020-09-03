@@ -1,9 +1,13 @@
-                                          # Javadoc
+# Javadoc
 
 **Installation:**
+
 Adding the JDK Javadoc to the NetBeans IDE:
+
 **Problem:** "No Javadoc found" displays in the Editor Popup window, how do I install documentation?
+
 **Solution:** Download and install the "Java SE Documentation" files from the Oracle Technology Network.
+
 1.	Download documentation for your Java platform (either JDK 5.0, JDK 6, or JDK 7)
 
        •	http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html - JDK 8
@@ -33,16 +37,21 @@ Below is the list of paths to Javadoc files on the Mac OS X operating system:
 The NetBeans IDE 7.0 correctly detects the Javadoc files when you add the JDK (/Library/Java/JavaVirtualMachines/1.6.0_22-b04-307.jdk) to the Platform Manager.
 
 **Adding Javadoc to a Project**
+
 **Problem:** A NetBeans update breaks the "show Javadoc" links, how do I point the NetBeans to the jar itself?
+
 **Solution:** Add the existing Javadoc either via the Library Manager or the Project Properties.
 
 **Adding Javadoc via the Library Manager**
+
 1.	In the NetBeans IDE, go to "Tools > Libraries".
 2.	In the Library Manager, choose the Javadoc tab.
 3.	Click "Add ZIP/Folder" and browse to where your project Javadoc is located.
 4.	Specify the Javadoc ZIP or folder and click "Add ZIP/Folder".
 5.	Click "OK" to close the Library Manager.
+
 **Adding Javadoc via the Project Properties**
+
 1.	In NetBeans IDE, right-click the project and choose Properties from the popup menu.
 2.	In the Category list, select Libraries.
 3.	In the Compile tab, click the "Add ZIP/Folder" button and browse to where your project Javadoc is located.
