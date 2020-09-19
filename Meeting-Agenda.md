@@ -42,3 +42,43 @@ Date/Location: 30-July-2020 at 9 pm on video call via ZOOM.
 *	Create separate Slack channels for different actions.
 
 
+
+
+# Meeting Agenda-2
+
+Date/Location: 25-August-2020 at 8 pm on video call via ZOOM.
+
+## Information Updates/Reminders
+
+=============================
+*	The next 1-1.2 weeks, we are going to work on a specific a unit testing tool and we will work with the UI design.
+
+
+*	Everyone should be able to use NetBeans or eclipse.
+
+### Decisions Needed
+
+================
+
+*	Decision about which unit testing tool we are going to use and how.
+
+*	Decision about the basic UI design of every function's page.
+
+*	Decision about work distribution.
+
+
+**General Items**
+
+=============
+
+*	Team will decide how the project will be more effective.
+
+*	Team will decide how the UI will be.
+
+*	Allocate team members to think which unit testing tool we are going to use.
+
+*	Creates Trello card for different actions.
+
+*	Create separate Slack channels for different actions.
+
+
